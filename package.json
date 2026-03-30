@@ -1,0 +1,31 @@
+{
+  "name": "map-bridge-skill",
+  "version": "0.1.0",
+  "description": "高德地图 → 百度地图/特斯拉车机 路线桥接工具",
+  "main": "scripts/map-bridge.js",
+  "bin": {
+    "map-bridge": "./scripts/map-bridge.js"
+  },
+  "scripts": {
+    "start": "node scripts/map-bridge.js",
+    "test": "node scripts/map-bridge.js test"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "amap",
+    "baidu",
+    "tesla",
+    "navigation",
+    "map"
+  ],
+  "author": "peerless6372",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/peerless6372/map-bridge-skill"
+  },
+  "engines": {
+    "node": ">=18.0"
+  }
+}
